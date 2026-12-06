@@ -17,6 +17,8 @@
     b.addEventListener('click', function () {
       var open = body.classList.toggle('nav-open');
       b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      // start the menu links below the close button, wherever the design's header puts it
+      if (open) { doc.style.setProperty('--nav-top', Math.round(b.getBoundingClientRect().bottom + 16) + 'px'); }
     });
   });
   document.addEventListener('click', function (e) {
