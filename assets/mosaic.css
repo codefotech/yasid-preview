@@ -333,3 +333,8 @@ body.nav-open .mo-mnav .btn { margin-top: 12px; }
   .mo-year__n, .p-1.mo-stat .mo-stat__n { font-size: 26px; }
 }
 .mo-tile .eyebrow { margin-bottom: 10px; }
+
+/* Executive Director's message as one white bento tile */
+.mo-edmsg { padding-block: clamp(10px, 1.5vw, 18px); }
+.mo-edmsg .edmsg__grid { background: #fff; border-radius: 28px; padding: clamp(18px, 3vw, 36px); }
+.mo-edmsg .edmsg__photo img { border-radius: 20px; }
