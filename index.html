@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YASID website · Choose a design</title>
+<meta name="description" content="Website design preview for YASID: 5 complete designs with the same pages and content.">
+<link rel="icon" href="https://images.squarespace-cdn.com/content/v1/6934a39a3a92cb63e354dc0f/e46f6147-0842-4cac-b9c6-a7a8adc8a90e/Logo+HiRes.png?format=100w">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+:root{--bg:#f7f3f4;--ink:#1f1520;--muted:#665a64;--line:#e8dde1;--brand:#c41d54;--brand-d:#3a0c22;--gold:#f4b63f;--card:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.top{position:relative;overflow:hidden;color:#fff;background:radial-gradient(900px 520px at 88% 105%,rgba(196,29,84,.55),transparent 62%),linear-gradient(155deg,#5a1235 0%,#2a0818 72%)}
+.top::after{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(180deg,rgba(255,255,255,.05) 0 1px,transparent 1px 14px);mask-image:linear-gradient(180deg,#000,transparent 70%);pointer-events:none}
+.ring{position:absolute;right:-170px;bottom:-230px;width:680px;opacity:.28;animation:spin 140s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.org{position:relative;z-index:1;display:flex;gap:14px;align-items:center;padding:26px 0}
+.org img{width:58px;height:58px;border-radius:50%;background:#fff;padding:2px}
+.org b{display:block;font-size:20px;letter-spacing:.04em}.org span{font-size:13px;color:#e6c7d3}
+.hero{position:relative;z-index:1;display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:end;padding:40px 0 56px}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#ffcf7a;margin:0 0 14px}
+h1{font-size:clamp(38px,6vw,70px);line-height:1.04;letter-spacing:-.03em;margin:0 0 20px}
+h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:#efd9e2;font-size:17px;max-width:640px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:12px;font-weight:700;font-size:15px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn--w{background:#fff;color:var(--brand-d)}.btn--o{border:1.5px solid rgba(255,255,255,.35);color:#fff}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{padding:20px;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(6px)}
+.stat b{display:block;font-size:40px;line-height:1;letter-spacing:-.02em}.stat span{font-size:14px;color:#e6c7d3}
+.pills{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:8px;padding:0 0 34px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);font-size:14px;font-weight:600}
+.pill:hover{background:rgba(255,255,255,.2)}
+.dots{display:inline-flex}.dots i{width:12px;height:12px;border-radius:50%;box-shadow:0 0 0 1.5px rgba(255,255,255,.6)}.dots i+i{margin-left:-4px}
+.col{padding:72px 0 16px}
+.col-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.col-head p.k{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--brand);margin:0 0 8px}
+.col-head h2{font-size:clamp(26px,3vw,36px);letter-spacing:-.02em;margin:0}.col-head .d{max-width:520px;color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.cards--one{grid-template-columns:1fr}
+.dcard{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .3s,transform .3s}
+.dcard:hover{box-shadow:0 24px 60px rgba(58,12,34,.12);transform:translateY(-3px)}
+.cards--one .dcard{display:grid;grid-template-columns:1.25fr 1fr}
+.shot{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:#efe6ea;border-bottom:1px solid var(--line)}
+.cards--one .shot{aspect-ratio:auto;min-height:100%;border-bottom:0;border-right:1px solid var(--line)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 4s ease}
+.dcard:hover .shot img{transform:translateY(-6%)}
+.url{position:absolute;left:12px;top:12px;font-size:12px;font-weight:600;padding:5px 10px;border-radius:8px;background:rgba(31,21,32,.75);color:#fff}
+.mock{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;font-size:28px;font-weight:800}
+.dbody{padding:26px 28px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
+.dnum{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.dbody h3{font-size:28px;letter-spacing:-.02em;margin:0}
+.dbody .look{font-weight:600;margin:0}.dbody .why{color:var(--muted);margin:0;font-size:15px}
+.ref{font-size:13px;color:var(--muted);margin:0}.ref a{color:var(--brand);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:12px}
+.links a{font-size:13px;font-weight:600;padding:6px 11px;border-radius:8px;background:var(--bg);border:1px solid var(--line)}
+.links a:hover{border-color:var(--brand);color:var(--brand)}
+.links a.main{background:var(--brand);color:#fff;border-color:var(--brand)}
+.about{margin:72px auto 0;padding:40px;border-radius:22px;background:#fff;border:1px solid var(--line)}
+.about h2{margin:0 0 10px;font-size:24px}.about p{color:var(--muted);margin:0 0 10px}
+footer{padding:40px 0 56px;color:var(--muted);font-size:14px;text-align:center}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.cards,.cards--one .dcard{grid-template-columns:1fr}.cards--one .shot{aspect-ratio:16/10;border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:520px){.about{padding:24px}.dbody{padding:22px}}
+</style></head><body>
+<header class="top"><svg class="ring" viewBox="-310 -310 620 620" fill="#f4b63f" aria-hidden="true"><circle r="228" fill="none" stroke="#f4b63f" stroke-width="10"/><circle cx="200.0" cy="0.0" r="26"/><circle cx="255.0" cy="0.0" r="40" fill-opacity=".55"/><circle cx="173.2" cy="100.0" r="26"/><circle cx="220.8" cy="127.5" r="40" fill-opacity=".55"/><circle cx="100.0" cy="173.2" r="26"/><circle cx="127.5" cy="220.8" r="40" fill-opacity=".55"/><circle cx="0.0" cy="200.0" r="26"/><circle cx="0.0" cy="255.0" r="40" fill-opacity=".55"/><circle cx="-100.0" cy="173.2" r="26"/><circle cx="-127.5" cy="220.8" r="40" fill-opacity=".55"/><circle cx="-173.2" cy="100.0" r="26"/><circle cx="-220.8" cy="127.5" r="40" fill-opacity=".55"/><circle cx="-200.0" cy="0.0" r="26"/><circle cx="-255.0" cy="0.0" r="40" fill-opacity=".55"/><circle cx="-173.2" cy="-100.0" r="26"/><circle cx="-220.8" cy="-127.5" r="40" fill-opacity=".55"/><circle cx="-100.0" cy="-173.2" r="26"/><circle cx="-127.5" cy="-220.8" r="40" fill-opacity=".55"/><circle cx="-0.0" cy="-200.0" r="26"/><circle cx="-0.0" cy="-255.0" r="40" fill-opacity=".55"/><circle cx="100.0" cy="-173.2" r="26"/><circle cx="127.5" cy="-220.8" r="40" fill-opacity=".55"/><circle cx="173.2" cy="-100.0" r="26"/><circle cx="220.8" cy="-127.5" r="40" fill-opacity=".55"/></svg><div class="wrap">
+<div class="org"><img src="https://images.squarespace-cdn.com/content/v1/6934a39a3a92cb63e354dc0f/e46f6147-0842-4cac-b9c6-a7a8adc8a90e/Logo+HiRes.png?format=300w" alt=""><div><b>YASID</b><span>Youth Alliance for Sustainable International Development · Cox’s Bazar · Since 2020</span></div></div>
+<div class="hero"><div><p class="kicker">Website design preview · 2026</p>
+<h1>Choose a look for the new <em>YASID</em> website</h1>
+<p>5 complete designs. One signature concept built from the YASID logo and its music program, 4 that follow the charity websites you shared, each with its own twist. Every design has the same 9 pages and the same content: home, about, programs, a program page, governance, updates, donate, volunteer form and contact. Use the switcher at the bottom of any page to compare the same page across designs.</p>
+<div class="btns"><a class="btn btn--w" href="#collection-a">Browse designs ↓</a><a class="btn btn--o" href="harmony/index.html">Start with Design 1 →</a></div></div>
+<div class="stats"><div class="stat"><b>5</b><span>designs</span></div><div class="stat"><b>9</b><span>pages each</span></div>
+<div class="stat"><b>1</b><span>shared content</span></div><div class="stat"><b>45</b><span>pages in total</span></div></div></div>
+<nav class="pills" aria-label="Jump to a design"><a class="pill" href="#d-harmony"><span class="dots"><i style=background:#C41D54></i><i style=background:#3B0A24></i><i style=background:#F4B63F></i></span>1. Harmony</a><a class="pill" href="#d-pulse"><span class="dots"><i style=background:#2347D4></i><i style=background:#FFD12E></i><i style=background:#0E1F5B></i></span>2. Pulse</a><a class="pill" href="#d-tide"><span class="dots"><i style=background:#E2A625></i><i style=background:#E04B36></i><i style=background:#2D9CDB></i></span>3. Tide</a><a class="pill" href="#d-grove"><span class="dots"><i style=background:#3E4A33></i><i style=background:#E9B44C></i><i style=background:#FFF8E7></i></span>4. Grove</a><a class="pill" href="#d-bright"><span class="dots"><i style=background:#173A8C></i><i style=background:#F7931E></i><i style=background:#F4F6FB></i></span>5. Bright</a></nav></div></header>
+<main class="wrap">
+<section class="col" id="collection-a"><div class="col-head"><div><p class="k">Collection A</p><h2>Signature: made from the logo</h2></div>
+<p class="d">An original design built only from YASID’s own identity: the ring of linked hands, the crimson of the logo and the music that runs through its work.</p></div>
+<div class="cards cards--one"><article class="dcard" id="d-harmony">
+<a class="shot" href="harmony/index.html"><img src="assets/thumbs/harmony.jpg" alt="Harmony homepage preview" loading="lazy"><span class="url">yasid.org · harmony</span></a>
+<div class="dbody"><p class="dnum"><span class="dots"><i style="background:#C41D54"></i><i style="background:#3B0A24"></i><i style="background:#F4B63F"></i></span>Design 1</p><h3>Harmony</h3>
+<p class="look">Logo crimson on warm cream with deep plum. Heavy Dela Gothic One headlines (the font YASID uses today) with DM Sans.</p><p class="why">The ring of figures in the YASID logo becomes a slowly turning ring of real program photos around the hero, and the five lines of a music stave run through the site: section dividers, and an “impact score” where each year from 2020 to 2025 is a note on the stave.</p>
+<p class="ref">Original concept built from the YASID logo and the Peace Through Music program.</p>
+<div class="links"><a class="main" href="harmony/index.html">Open homepage</a><a href="harmony/about/index.html">About</a><a href="harmony/programs/index.html">Programs</a><a href="harmony/programs/peace-through-music/index.html">Program detail</a><a href="harmony/governance/index.html">Governance</a><a href="harmony/updates/index.html">Updates</a><a href="harmony/donate/index.html">Donate</a><a href="harmony/volunteer/index.html">Volunteer</a><a href="harmony/contact/index.html">Contact</a></div></div></article></div></section>
+<section class="col" id="collection-b"><div class="col-head"><div><p class="k">Collection B</p><h2>Following your references</h2></div>
+<p class="d">Each design follows the layout of one of the charity websites you shared, rebuilt for YASID with its own colours and a unique detail.</p></div>
+<div class="cards"><article class="dcard" id="d-pulse">
+<a class="shot" href="pulse/index.html"><img src="assets/thumbs/pulse.jpg" alt="Pulse homepage preview" loading="lazy"><span class="url">yasid.org · pulse</span></a>
+<div class="dbody"><p class="dnum"><span class="dots"><i style="background:#2347D4"></i><i style="background:#FFD12E"></i><i style="background:#0E1F5B"></i></span>Design 2</p><h3>Pulse</h3>
+<p class="look">Royal blue and sunshine yellow on ice-blue panels. Plus Jakarta Sans throughout, with a grunge Rubik Dirt hero word.</p><p class="why">A giving-first homepage: the donation widget sits in the hero, programs become gift cards with quantity steppers, then vivid program tiles, campaign cards, a story carousel and a video band. Unique detail: the distressed “YOUTH” hero word and a giant outlined YASID wordmark that closes every page.</p>
+<p class="ref">Follows: Blue-and-yellow charity concept (your reference images 1 and 2)</p>
+<div class="links"><a class="main" href="pulse/index.html">Open homepage</a><a href="pulse/about/index.html">About</a><a href="pulse/programs/index.html">Programs</a><a href="pulse/programs/peace-through-music/index.html">Program detail</a><a href="pulse/governance/index.html">Governance</a><a href="pulse/updates/index.html">Updates</a><a href="pulse/donate/index.html">Donate</a><a href="pulse/volunteer/index.html">Volunteer</a><a href="pulse/contact/index.html">Contact</a></div></div></article><article class="dcard" id="d-tide">
+<a class="shot" href="tide/index.html"><img src="assets/thumbs/tide.jpg" alt="Tide homepage preview" loading="lazy"><span class="url">yasid.org · tide</span></a>
+<div class="dbody"><p class="dnum"><span class="dots"><i style="background:#E2A625"></i><i style="background:#E04B36"></i><i style="background:#2D9CDB"></i></span>Design 3</p><h3>Tide</h3>
+<p class="look">Warm cream with mustard, signal red and sea blue on deep navy. Friendly Outfit headlines with Mulish.</p><p class="why">Classic charity-template rhythm: a dark photo hero with a portrait revealed through torn paper, a big scrolling word ticker, a “main goal” block with progress bars, an arched photo, a centred call between two photos and three colour cards. Unique detail: torn-paper edges on key photos and between sections, like a scrapbook of field notes.</p>
+<p class="ref">Follows: Charity template with torn-paper hero (your reference image 3)</p>
+<div class="links"><a class="main" href="tide/index.html">Open homepage</a><a href="tide/about/index.html">About</a><a href="tide/programs/index.html">Programs</a><a href="tide/programs/peace-through-music/index.html">Program detail</a><a href="tide/governance/index.html">Governance</a><a href="tide/updates/index.html">Updates</a><a href="tide/donate/index.html">Donate</a><a href="tide/volunteer/index.html">Volunteer</a><a href="tide/contact/index.html">Contact</a></div></div></article><article class="dcard" id="d-grove">
+<a class="shot" href="grove/index.html"><img src="assets/thumbs/grove.jpg" alt="Grove homepage preview" loading="lazy"><span class="url">yasid.org · grove</span></a>
+<div class="dbody"><p class="dnum"><span class="dots"><i style="background:#3E4A33"></i><i style="background:#E9B44C"></i><i style="background:#FFF8E7"></i></span>Design 4</p><h3>Grove</h3>
+<p class="look">Deep olive and mustard on warm cream. Roboto Slab serif headings with Inter, square-cornered cards and buttons.</p><p class="why">A calm, documentary feel: photos start in black and white and bloom into colour when you hover or focus them (on phones, as they scroll into view), while key words carry a mustard highlighter mark. The homepage follows the reference: a monochrome hero with overlapping campaign and fund cards, a short story with dotted-ring badges, a video band, causes, a donation form, team, testimonials and a mustard newsletter band.</p>
+<p class="ref">Follows: Olive and mustard nonprofit foundation (your reference image 4)</p>
+<div class="links"><a class="main" href="grove/index.html">Open homepage</a><a href="grove/about/index.html">About</a><a href="grove/programs/index.html">Programs</a><a href="grove/programs/peace-through-music/index.html">Program detail</a><a href="grove/governance/index.html">Governance</a><a href="grove/updates/index.html">Updates</a><a href="grove/donate/index.html">Donate</a><a href="grove/volunteer/index.html">Volunteer</a><a href="grove/contact/index.html">Contact</a></div></div></article><article class="dcard" id="d-bright">
+<a class="shot" href="bright/index.html"><img src="assets/thumbs/bright.jpg" alt="Bright homepage preview" loading="lazy"><span class="url">yasid.org · bright</span></a>
+<div class="dbody"><p class="dnum"><span class="dots"><i style="background:#173A8C"></i><i style="background:#F7931E"></i><i style="background:#F4F6FB"></i></span>Design 5</p><h3>Bright</h3>
+<p class="look">Deep navy and warm orange on soft paper white. Friendly Lexend type, pill buttons and generously rounded photos.</p><p class="why">Clean youth-charity layout: split hero, overlapping photo pairs, checklists, program cards with round icon badges, a video band, a testimonial carousel and an FAQ. Unique detail: every key photo sits on offset navy and orange blocks, and an orange “Volunteer Zone” tab hangs from the top-right corner of every page.</p>
+<p class="ref">Follows: Navy and orange youth charity concept (your reference image 5)</p>
+<div class="links"><a class="main" href="bright/index.html">Open homepage</a><a href="bright/about/index.html">About</a><a href="bright/programs/index.html">Programs</a><a href="bright/programs/peace-through-music/index.html">Program detail</a><a href="bright/governance/index.html">Governance</a><a href="bright/updates/index.html">Updates</a><a href="bright/donate/index.html">Donate</a><a href="bright/volunteer/index.html">Volunteer</a><a href="bright/contact/index.html">Contact</a></div></div></article></div></section>
+
+<section class="about"><h2>About this preview</h2>
+<p>Content comes from the current YASID website: the 2020 origin story, vision and mission, the five SDGs, impact by year from 2020 to 2025, where YASID works, the Peace Through Music program and its voices of transformation, Kysar Hamid’s leadership story, the safeguarding standards, registration number CXB-1191/21, the latest updates and the donor FAQs. Photos are YASID’s own, loaded from the current website.</p>
+<p>Donation targets and amounts raised, donor counts, “what your gift does” amounts, the email address, phone number and payment account details are samples until YASID supplies final content. Team photos beyond the Executive Director and the annual report files are still needed. Forms are for preview only and send nothing.</p></section>
+</main><footer>Design preview for YASID · Youth Alliance for Sustainable International Development</footer>
+</body></html>

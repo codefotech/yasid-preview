@@ -1,0 +1,19 @@
+/* Preview chrome: top notice + bottom design switcher. Not part of any design. */
+.pv-banner { position: relative; z-index: 60; background: #12161c; color: #d7dde5; font: 500 13px/1.45 'Inter', system-ui, sans-serif; text-align: center; padding: 8px 16px; letter-spacing: 0; }
+.pv-banner b { color: #fff; }
+.pv-banner a { color: #ffd166; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; margin-left: 4px; }
+.pv-switch { position: fixed; z-index: 150; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; align-items: center; gap: 4px; padding: 6px; max-width: calc(100vw - 24px); overflow-x: auto; scrollbar-width: none; background: rgba(18, 22, 28, .92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, .12); border-radius: 999px; box-shadow: 0 14px 40px rgba(0, 0, 0, .35); font: 600 13px/1 'Inter', system-ui, sans-serif; color: #c9d1db; letter-spacing: 0; }
+.pv-switch::-webkit-scrollbar { display: none; }
+.pv-label { padding: 0 10px 0 12px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #8b95a3; }
+.pv-item { display: inline-flex; align-items: center; gap: 7px; padding: 8px 12px; border-radius: 999px; color: #c9d1db; white-space: nowrap; transition: background .2s, color .2s; }
+.pv-item:hover { background: rgba(255, 255, 255, .1); color: #fff; }
+.pv-item.is-cur { background: #fff; color: #12161c; }
+.pv-dots { display: inline-flex; }
+.pv-dots i { width: 10px; height: 10px; border-radius: 50%; box-shadow: 0 0 0 1.5px rgba(255, 255, 255, .5); }
+.pv-dots i + i { margin-left: -3px; }
+.pv-name { display: none; }
+.pv-item.is-cur .pv-name { display: inline; }
+.pv-all svg { width: 14px; height: 14px; fill: currentColor; }
+.pv-toast { position: fixed; z-index: 160; left: 50%; bottom: 84px; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; background: #12161c; color: #fff; padding: 12px 20px; border-radius: 12px; font: 600 14px/1.4 'Inter', system-ui, sans-serif; transition: all .3s; box-shadow: 0 12px 30px rgba(0, 0, 0, .3); max-width: calc(100vw - 32px); text-align: center; }
+.pv-toast.is-on { opacity: 1; transform: translate(-50%, 0); }
+@media (max-width: 640px) { .pv-label { display: none; } .pv-item { padding: 8px 10px; } .pv-banner { font-size: 12px; } }
